@@ -1,9 +1,15 @@
 ### Enunciado de la práctica
 * Nombre del proyecto: **apaw-ep-_nombre-apellido_**.
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
+   * Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query).
+   * Una liberación (**v1.0.0-release**), una vez cerrado el **4º end-point**.
+   * Una liberación (**v1.1.0-release**), una vez cerrado el **8º end-point**.
+   * Issue# para aplicar el patrón **Builder**
+   * Issue# para aplicar el patrón **Composite**
+   * Issue# para aplicar el patrón **Observer**
 * [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip).
 
-#### Indicar como texto en la subida las siguientes URLs:
+#### Indicar como texto en la subida de la práctica las siguientes URLs:
 * URL de GitHub.
 * URL de Travis-CI.
 * URL de Sonarcloud.
@@ -38,33 +44,4 @@
    * Tratamiento de errores. 
    * Calidad de la arquitectura (GRASP, SOLID, **patrones**...).
 
-
-Ejercicios
-(+2). Factoría con patrón Singleton de una entidad. Se almacenan y se buscan las entidades por la id de la entidad . La factoría no los crea, solo gestiona los objetos. Debe ir con test de prueba
-(+2). Builder de una entidad. Debe ir con test de prueba
-(+2). Patrón Composite de una entidad . La entidad no puede ser cambiada de su interfaz publico dado. Mediante el método view() se visualiza la id si es una entidad y name (String) si es una agrupación. Debe ir con test de prueba
-(+2). Patrón Strategy. Buscar, comprender , explicar y realizar un ejemplo propio de su funcionamiento
-(+2). A la Factoría anterior,  aplicarle el patrón Observer, para que cada vez que se añade un objeto nuevo, provoque un evento, es decir, se notifique a todos los observadores.  Debe ir con test de prueba
-
-
-Establecer las notas en un proyecto de github (To Do) de 8 peticiones del API, con al menos:
-
-Un GET, PUT, PATCH  y DELETE
-Un POST con relación 0..1
-Un POST con relación 0..n
-Una búsqueda (query)
-Documentarlo en el README.md y realizar commit. 
-
-Cuando se va a programar una petición del API, se convierte en issue y se trabajará en la rama. Se programa de principio a fin. commit al funcionar con los test. Se debe REFACTORIZAR, commit después de refactorizar
-
-Dos liberaciones de código para producción, a mitad camino (release-1.0.0) y al final (release-1.1.0)
-
-
-
-Evaluación
-(+2) Preparación del proyecto, 1º API
-(+1,5) 2º API al 3º API
-(+1,5) 4º API con liberación de la release
-(+1) 5º API al 7º API
-(+0,5) 8º API
-Proyecto de ejemplo: https://github.com/miw-upm/APAW-themes-layers
+#### [Proyecto de ejemplo: https://github.com/miw-upm/APAW-api-themes](https://github.com/miw-upm/APAW-api-themes)

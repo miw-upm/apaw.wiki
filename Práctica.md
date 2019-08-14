@@ -1,4 +1,4 @@
-### Enunciado de la práctica
+### :page_with_curl: Enunciado de la práctica
 * Nombre del proyecto: **apaw-ep-_nombre-apellido_**.
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
    * **1º Issue#**. Crear el ecosistema
@@ -10,9 +10,13 @@
    * **12º Issue#**. Aplicar el patrón **Observer**
    * **3ª liberación (v1.2.0-release)**, una vez cerrado los patrones.
    * Además, se podrán utilizar las issues adicionales que se consideren convenientes.
-* [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip).
 
-#### Indicar como texto en la subida de la práctica las siguientes URLs:
+### :dvd: [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip).
+
+### :dvd: [Proyecto de ejemplo: _https://github.com/miw-upm/apaw-ep-themes_](https://github.com/miw-upm/apaw-ep-themes)
+
+### :clap: Entraga de la práctica
+Indicar como texto en la subida de la práctica las siguientes URLs:
 * URL de GitHub.
 * URL de Travis-CI.
 * URL de Sonarcloud.
@@ -20,7 +24,7 @@
 * URL del despliegue en Heroku.
 > **NOTA. Acordarse de dar al botón de envío**
 
-#### Criterios de evaluación (ver rúbrica)
+### :ballot_box_with_check: Criterios de evaluación (ver rúbrica)
 * Completud y corrección de lo entregado respecto al enunciado.
 * Adecuación de la temporalidad de desarrollo según el enunciado.
 * Mantenimiento de calidad del código según Travis-CI, Sonar, Better Code Hub.
@@ -47,5 +51,3 @@
    * Eliminar código muerto.
    * Tratamiento de errores. 
    * Calidad de la arquitectura (GRASP, SOLID, **patrones**...).
-
-#### [Proyecto de ejemplo: https://github.com/miw-upm/apaw-ep-themes](https://github.com/miw-upm/apaw-ep-themes)

@@ -1,12 +1,15 @@
 ### Enunciado de la práctica
 * Nombre del proyecto: **apaw-ep-_nombre-apellido_**.
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
-   * Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query).
-   * Una liberación (**v1.0.0-release**), una vez cerrado el **4º end-point**.
-   * Una liberación (**v1.1.0-release**), una vez cerrado el **8º end-point**.
-   * Issue# para aplicar el patrón **Builder**
-   * Issue# para aplicar el patrón **Composite**
-   * Issue# para aplicar el patrón **Observer**
+   * **1º Issue#**. Crear el ecosistema
+   * **2º..9º Issue#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**)
+   * **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
+   * **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.
+   * **10º Issue#**. Aplicar el patrón **Builder**
+   * **11º Issue#**. Aplicar el patrón **Composite**
+   * **12º Issue#**. Aplicar el patrón **Observer**
+   * **3ª liberación (v1.2.0-release)**, una vez cerrado los patrones.
+   * Además, se podrán utilizar las issues adicionales que se consideren convenientes.
 * [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip).
 
 #### Indicar como texto en la subida de la práctica las siguientes URLs:
@@ -44,4 +47,4 @@
    * Tratamiento de errores. 
    * Calidad de la arquitectura (GRASP, SOLID, **patrones**...).
 
-#### [Proyecto de ejemplo: https://github.com/miw-upm/APAW-api-themes](https://github.com/miw-upm/APAW-api-themes)
+#### [Proyecto de ejemplo: https://github.com/miw-upm/apaw-ep-themes](https://github.com/miw-upm/apaw-ep-themes)

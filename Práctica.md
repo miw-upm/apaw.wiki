@@ -18,6 +18,7 @@
 * URL de Sonarcloud.
 * URL de Better Code Hub.
 * URL del despliegue en Heroku.
+> **NOTA. Acordarse de dar al botón de envío**
 
 #### Criterios de evaluación (ver rúbrica)
 * Completud y corrección de lo entregado respecto al enunciado.

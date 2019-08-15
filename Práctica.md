@@ -1,7 +1,8 @@
 ### :page_with_curl: Enunciado de la práctica
 * Nombre del proyecto: **apaw-ep-_nombre-apellido_**.
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
-   * **1º Issue#**. Crear el ecosistema
+   * **Crear el proyecto local y remoto**. Preparar un proyecto de gestión (tipo **Scrum**) en GitHub
+   * **1º Issue#**. Crear el ecosistema completo
    * **2º..9º Issue#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**)
    * **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
    * **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.

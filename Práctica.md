@@ -1,18 +1,18 @@
 ### :page_with_curl: Enunciado de la práctica
 * Nombre del proyecto: **apaw-ep-_nombre-apellido_**.
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
-   * **Crear el proyecto local y remoto**. Preparar un proyecto de gestión (tipo **Scrum**) en GitHub
-   * **1º Issue#**. Crear el ecosistema completo
-   * **2º..9º Issue#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**)
+   * **Crear el proyecto local y remoto**. Preparar un proyecto de gestión (tipo **Scrum**) en GitHub.
+   * **1º Issue#**. Crear el ecosistema completo. **Hito: viernes, 4 de octubre, 16:00**.
+   * **2º..9º Issue#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**).
    * **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
    * **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.
-   * **10º Issue#**. Aplicar el patrón **Builder**
-   * **11º Issue#**. Aplicar el patrón **Composite**
-   * **12º Issue#**. Aplicar el patrón **Observer**
+   * **10º Issue#**. Aplicar el patrón **Builder**.
+   * **11º Issue#**. Aplicar el patrón **Composite**.
+   * **12º Issue#**. Aplicar el patrón **Observer**.
    * **3ª liberación (v1.2.0-release)**, una vez cerrado los patrones.
    * Además, se podrán utilizar las issues adicionales que se consideren convenientes.
 
-### :dvd: [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip).
+### :dvd: [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip)
 
 ### :dvd: [Proyecto de ejemplo: _https://github.com/miw-upm/apaw-ep-themes_](https://github.com/miw-upm/apaw-ep-themes)
 
@@ -23,7 +23,7 @@ Indicar como texto en la subida de la práctica las siguientes URLs:
 * URL de Sonarcloud.
 * URL de Better Code Hub.
 * URL del despliegue en Heroku.
-> **NOTA. Acordarse de dar al botón de envío**
+> **NOTA. Acordarse de dar al botón de envío**.
 
 ### :ballot_box_with_check: Criterios de evaluación (ver rúbrica)
 * Completud y corrección de lo entregado respecto al enunciado.

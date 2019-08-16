@@ -4,12 +4,12 @@
    * **Crear el proyecto local y remoto**. Preparar un proyecto de gestión (tipo **Scrum**) en GitHub.
    * **1º Issue#**. Crear el ecosistema completo y las 8 end-points en el proyecto de gestión. **Hito: viernes, 4 de octubre, 16:00**.
    * **2º..9º Issue#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**).
-      * **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
-      * **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.
-   * **10º Issue#**. Aplicar el patrón **Builder**.
-   * **11º Issue#**. Aplicar el patrón **Composite**.
-   * **12º Issue#**. Aplicar el patrón **Observer**.
-   * **3ª liberación (v1.2.0-release)**, una vez cerrado los patrones.
+      * **10º Issue#**. **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
+      * **11º Issue#**. **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.
+   * **12º Issue#**. Aplicar el patrón **Builder**.
+   * **13º Issue#**. Aplicar el patrón **Composite**.
+   * **14º Issue#**. Aplicar el patrón **Observer**.
+   * **15º Issue#**. **3ª liberación (v1.2.0-release)**, una vez cerrado los patrones.
    * Además, se podrán utilizar las issues adicionales que se consideren convenientes.
 
 ### :dvd: [Plantilla de la práctica en: _docs/apaw-ep-template.zip_](docs/apaw-ep-template.zip)

@@ -3,7 +3,7 @@
 * Detalles del enunciado en la entrega: `APAW. EP. Diagrama de Clases & API (0%)(OBLIGATORIO)`, junto con su `retroalimentación`.
    * **Crear el proyecto local y remoto**. **Issue#**. Preparar un proyecto de gestión (tipo **Scrum**) en GitHub.
    * **Issue#**. Crear el ecosistema completo y las 8 end-points en el proyecto de gestión. **Hito: viernes, 4 de octubre, 16:00**.
-   * **8xIssues#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**).
+   * **8 x Issues#**. Se deben implementar un **API con 8 end-points**, cada **end-point** asociado a un **issue#** diferente. Deberá tener un GET, PUT, PATCH, DELETE, POST con relación 0..1, POST con relación 0..n y una búsqueda (query). Se debe aplicar la arquitectura dada en la retroalimentación (**layers** VS **resources**).
       * **Issue#**. **1ª liberación (v1.0.0-release)**, una vez cerrado el **4º end-point**.
       * **Issue#**. **2ª liberación (v1.1.0-release)**, una vez cerrado el **8º end-point**.
    * **Issue#**. Aplicar el patrón **Builder**.

@@ -4,6 +4,7 @@
 * Estudio en profundidad del patron Publisher-Subscriber con el proyecto projectreactor.io
 * Arquitectura por Capas (Layers) VS por Recursos (Resources)
 * Incorporación de los microservicios en Arquitectura Web
+* Introducción a GraphQL
 * Introducción a Spring Boot
 * Realización de ejemplos y prácticas de API's con Spring Boot
 * Patrón DAO con SQL & MongoDB

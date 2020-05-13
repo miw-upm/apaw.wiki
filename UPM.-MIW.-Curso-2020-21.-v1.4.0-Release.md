@@ -5,7 +5,6 @@
 * Priorizar la Programación funcional y la programación con Stream.
 * Desarrollo de una práctica colaborativa mediante Spring y Arquitectura Hexagonal.
 * Potenciar las arquitecturas Web frente a Patrones de Diseño.
-* 
 * Introducción a la programación Reactiva.
 
 ### :movie_camera: Videos (www.youtube.com/miw-upm)

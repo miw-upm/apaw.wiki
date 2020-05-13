@@ -1,6 +1,7 @@
-# Universidad Politécnica de Madrid <br>Máster en Ingeniería Web <br>_APAW_. Arquitectura y Patrones para Aplicaciones Web _(Curso 2019-20)_
+# Universidad Politécnica de Madrid <br>Máster en Ingeniería Web <br>_APAW_. Arquitectura y Patrones para Aplicaciones Web _(Curso 2020-21)_
 
 ## :chart_with_upwards_trend: Mejoras
+* Programación funcional
 * Estudio en profundidad del patron Publisher-Subscriber con el proyecto projectreactor.io
 * Arquitectura por Capas (Layers) VS por Recursos (Resources)
 * Incorporación de los microservicios en Arquitectura Web
